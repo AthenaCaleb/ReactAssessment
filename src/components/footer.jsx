@@ -3,7 +3,7 @@
 function Footer() {
   return (
     <footer className="app-footer">
-      <p>© 2026 Food Delivery App</p>
+      <p>2026 Food Delivery App</p>
     </footer>
   );
 }
